@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8">
+<title>El celular misterioso</title>
+<meta name="claude:search" content="Búsqueda del tesoro que se juega en un celular de mentira envuelto para regalo. Cada app es un acertijo que lleva a un lugar de la casa, con una cuenta regresiva para encontrar cada pista. La alarma y el teléfono suenan. Juego de pistas, escape room casero, rosa y rojo con un moño.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--pink:#ff9db3;--red:#c4123f;--ink:#3d0718;--paper:#fff6f3;--sun:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--red);color:var(--ink);font:500 17px/1.45 Fredoka,"Trebuchet MS",sans-serif;display:grid;place-items:center;overflow-x:clip}
+button{font:inherit;color:inherit;border:0;cursor:pointer;min-height:44px;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,p{margin:0}h1{font-size:36px;line-height:1.05;font-weight:600}h2{font-size:27px;line-height:1.1;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#fono{position:relative;width:100%;height:100%;height:100dvh;min-height:0;background:var(--pink);overflow:hidden;display:flex;flex-direction:column}
+@media(min-width:520px){#fono{width:390px;height:min(800px,94vh);border:10px solid var(--ink);border-radius:46px;box-shadow:16px 18px 0 #8d0a2c}}
+#barra{position:relative;z-index:2;display:flex;justify-content:space-between;padding:14px 26px 6px;font-size:15px}
+#cinta{position:absolute;inset:0;width:100%;height:100%}
+#vista{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;overflow-y:auto;padding:12px 22px 24px}
+.btn{background:var(--ink);color:#fff;border-radius:99px;padding:12px 24px;font-weight:600}
+.link{background:none;text-decoration:underline;text-underline-offset:4px;padding:8px}
+.top h2,.fin .link,#cta{background:var(--paper);border-radius:99px;padding:8px 18px}#cta{width:max-content;margin-inline:auto}
+.fin{margin-top:auto;display:grid;gap:8px;justify-items:center;text-align:center;padding-top:16px}
+.lock{background:var(--paper);border-radius:28px;padding:22px;text-align:center;margin:auto 0}
+.dots{display:flex;gap:14px;justify-content:center;margin:16px 0}.dots i{width:16px;height:16px;border-radius:50%;border:2px solid var(--ink)}.dots i.on{background:var(--ink)}
+.mal{animation:no .35s}@keyframes no{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+.keys{display:grid;grid-template-columns:repeat(3,68px);gap:10px;justify-content:center}.keys button{height:58px;border-radius:20px;background:#ffd9e0;font-size:24px;font-weight:600}.keys button:active{background:var(--sun)}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.app{background:var(--paper);border-radius:28px;padding:16px 8px 12px;display:grid;justify-items:center;gap:6px}
+.app svg{width:58px;height:58px}.app[disabled]{background:#ffc3d0;color:#7a2a40;cursor:default}
+.app.nueva{background:var(--sun);animation:late 1.2s infinite}@keyframes late{50%{transform:scale(1.04)}}
+.top{display:flex;align-items:center;gap:6px;margin-bottom:12px}.top button{background:var(--paper);border-radius:99px;padding:0 16px}
+.caja{background:var(--paper);border-radius:28px;padding:20px}
+.lugar{background:var(--sun);border-radius:28px;padding:22px;margin-top:16px;display:grid;gap:12px;justify-items:start}
+.crono{width:100%}.crono b{display:block;font-size:64px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums}.crono span{display:block;height:12px;border-radius:9px;background:#fff6f3;margin-top:10px;overflow:hidden}.crono span i{display:block;height:100%;background:var(--red);transition:width .3s linear}.poco b{color:#a30c32}
+#h.sona{animation:no .3s infinite}
+.hora{font-size:76px;line-height:1;font-weight:600;text-align:center;margin:26px 0 14px}
+.visor{height:300px;border-radius:28px;background:#7ec8d8;overflow:hidden}.visor svg{width:100%;height:100%}
+input[type=range]{width:100%;height:44px;accent-color:var(--red)}
+.chat{display:grid;gap:8px}.chat p{background:var(--paper);border-radius:20px 20px 20px 5px;padding:10px 16px;max-width:84%;justify-self:start}.chat p.yo{background:var(--red);color:#fff;border-radius:20px 20px 5px 20px;justify-self:end}
+.ops{display:grid;gap:8px;margin-top:16px}.ops button{background:var(--sun);border-radius:20px;padding:10px 16px}
+.lcd{background:#c9d8a8;border-radius:18px;padding:18px 10px;height:92px;transition:transform .8s}.lcd svg{width:100%;height:100%}.giro{transform:rotate(180deg)}
+.calc{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}.calc button{height:52px;border-radius:16px;background:var(--paper);font-size:22px}.calc .op{background:var(--sun)}
+.oscuro{position:relative;flex-shrink:0;height:clamp(240px,45dvh,380px);border-radius:28px;background:var(--sun);overflow:hidden;touch-action:none;cursor:none;--x:50%;--y:92%}
+.oscuro b{position:absolute;font-size:27px}.oscuro::after{content:"";position:absolute;inset:0;background:radial-gradient(circle 66px at var(--x) var(--y),transparent 70%,#22030d 100%)}
+.llama{text-align:center;margin:auto 0;display:grid;gap:18px;justify-items:center}.llama svg{width:130px}.vibra{animation:no .4s infinite}
+.pap{pointer-events:none;position:absolute;top:-20px;width:11px;height:18px;animation:cae 3.5s linear infinite}@keyframes cae{to{transform:translateY(900px) rotate(720deg)}}
+</style>
+<main id="fono">
+<svg id="cinta" viewBox="0 0 390 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g fill="#ffb3c4"><circle cx="50" cy="90" r="16"/><circle cx="330" cy="150" r="16"/><circle cx="70" cy="330" r="16"/><circle cx="320" cy="430" r="16"/><circle cx="60" cy="580" r="16"/><circle cx="330" cy="700" r="16"/></g>
+<path fill="#c4123f" d="M170 0h50v800h-50zM0 84h390v46H0z"/><path fill="#a30c32" d="M208 0h12v800h-12zM0 120h390v10H0z"/>
+<path fill="#e0224f" d="M195 107C150 30 70 40 84 92c8 32 70 32 111 15zM195 107c45-77 125-67 111-15-8 32-70 32-111 15z"/><path fill="#8d0a2c" d="M186 104c-30-34-70-34-72-14 2 16 40 22 72 14zM204 104c30-34 70-34 72-14-2 16-40 22-72 14z"/><rect x="176" y="86" width="38" height="42" rx="12" fill="#e0224f"/></svg>
+<div id="barra"><span id="reloj"></span><span id="prog"></span></div>
+<div id="vista" aria-live="polite"></div>
+</main>
+<script>
+{
+/* ===== PARA PERSONALIZAR: textos, lugares y códigos ===== */
+const INICIO='2580';
+const CODIGOS=['7391','4628','8153','2964','5732','9406']; // tarjetas físicas, en orden
+/* segundos para encontrar cada pista: cada vez menos */
+const TIEMPOS=[120,105,90,75,60,60];
+const APPS=[
+ {n:'Alarma',lugar:'Donde todas las mañanas pedís “cinco minutos más”.',ayuda:'En la mesa de luz.'},
+ {n:'Cámara',lugar:'Buscá a la persona más linda de la casa. Vive ahí adentro y te copia todo.',ayuda:'En el espejo del baño.'},
+ {n:'Mensajes',lugar:'Frío, una luz que se prende sola y alguien que abre a mirar aunque ya sepa lo que hay.',ayuda:'En la heladera.'},
+ {n:'Calculadora',lugar:'Las cuentas no mienten: BOLSILLO. El de la campera que más usás.',ayuda:'En el bolsillo de tu campera.'},
+ {n:'Linterna',lugar:'Abajo del almohadón, donde siempre se pierde el control remoto.',ayuda:'En el sillón, abajo del almohadón.'},
+ {n:'Teléfono',lugar:'Alguien dejó una tarjeta en el placard, en una caja que no combina con nada.',ayuda:'En el placard, en la caja grande.'}
+];
+const CHAT=[
+ {m:['Hola. ¿Hay alguien ahí?','Soy tu regalo.'],o:['¿Mi regalo escribe?','Demostralo']},
+ {m:['Tengo más de un talento, pero no voy a contar todos mis secretos todavía.','Pero hoy estoy en una caja y no veo nada.'],o:['¿Dónde estás?','¿Te doy una pista yo?']},
+ {m:['No te lo voy a decir tan fácil. Primero buscá a un amigo mío.','Vive en la cocina, es alto y nunca se calienta por nada.'],o:['Ya sé quién es','Ni idea, contame más']}
+];
+const LLAMADA=['¿Hola? ¿Me escuchás?','Veo que llegaste bastante lejos.','Tengo que confesarte algo: tu novio es mi cómplice.','Hace tiempo que estamos preparando este momento.','Pero ya no puedo guardar más el secreto.','Estoy más cerca de lo que pensás.','¿Nos conocemos?'];
+const FINAL='Se terminaron los códigos, las llamadas y las cuentas regresivas. Pero todavía nos queda algo pendiente.';
+/* ======================================================== */
+const ICO=[
+ '<circle cx="30" cy="32" r="21" fill="#c4123f"/><circle cx="30" cy="32" r="15" fill="#fff"/><path d="M30 22v10l7 5M10 14l8-7M50 14l-8-7" stroke="#3d0718" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ '<path d="M20 16l4-6h12l4 6z" fill="#3d0718"/><rect x="5" y="15" width="50" height="36" rx="9" fill="#2f8fa6"/><circle cx="30" cy="33" r="12" fill="#fff"/><circle cx="30" cy="33" r="7" fill="#3d0718"/>',
+ '<path d="M8 10h44a5 5 0 015 5v24a5 5 0 01-5 5H28L15 55V44H8a5 5 0 01-5-5V15a5 5 0 015-5z" fill="#e0224f"/><g fill="#fff"><circle cx="19" cy="27" r="4"/><circle cx="30" cy="27" r="4"/><circle cx="41" cy="27" r="4"/></g>',
+ '<rect x="11" y="4" width="38" height="52" rx="8" fill="#3d0718"/><rect x="17" y="10" width="26" height="12" rx="3" fill="#c9d8a8"/><g fill="#ff9db3"><circle cx="21" cy="31" r="4"/><circle cx="30" cy="31" r="4"/><circle cx="39" cy="31" r="4"/><circle cx="21" cy="44" r="4"/><circle cx="30" cy="44" r="4"/><circle cx="39" cy="44" r="4"/></g>',
+ '<path d="M17 24h26l-6 10v21H23V34z" fill="#3d0718"/><path d="M17 24h26v-6H17z" fill="#c4123f"/><path d="M20 13l-4-8M30 12V3M40 13l4-8" stroke="#e08a00" stroke-width="4" stroke-linecap="round"/>',
+ '<path d="M14 6l9-1 5 14-7 5c3 7 7 11 14 14l6-7 13 6-1 9c-1 6-6 9-12 8C22 51 9 36 6 18 5 11 8 7 14 6z" fill="#2f8fa6"/>'];
+const svg=i=>`<svg viewBox="0 0 60 60" aria-hidden="true">${ICO[i]}</svg>`;
+const $=s=>document.querySelector(s),V=$('#vista'),K='celular-misterioso-navidad-v2';
+let s={n:0,ok:[],t:{},fin:false};
+try{s=Object.assign(s,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}};
+let inicioTramo=0;
+function pausa(){const c=$('#cro');if(c&&inicioTramo){const i=+c.dataset.i;s.t[i]=Math.max(0,s.t[i]-(Date.now()-inicioTramo));inicioTramo=0;save()}}
+let validando=false,pin='',alvo=-1,snooze=0,paso=0,charla=[],disp='0',acc=null,op=null,nuevo=true,luz=new Set(),timer=0;
+
+const hora=()=>$('#reloj').textContent=new Date().toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hour12:false});
+hora();setInterval(hora,20000);
+/* sonido: un WAV generado acá, en un solo reproductor */
+const wav=(notas,largo)=>{const R=16000,N=R*largo|0,b=new DataView(new ArrayBuffer(44+N*2)),w=(o,x)=>[...x].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));
+ w(0,'RIFF');b.setUint32(4,36+N*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);b.setUint32(24,R,true);b.setUint32(28,R*2,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,N*2,true);
+ for(const [t0,d,f] of notas)for(let i=0;i<d*R;i++){const x=i/R,e=Math.min(1,x/.005,(d-x)/.01),q=Math.sin(6.2832*f*x);b.setInt16(44+((t0*R|0)+i)*2,e*(q+.45*Math.sin(18.85*f*x))*21000,true)}
+ return URL.createObjectURL(new Blob([b.buffer],{type:'audio/wav'}))};
+const SON={alarma:wav([[0,.09,1040],[.13,.09,1040],[.26,.09,1040],[.39,.09,1040]],.95),tel:wav([[0,.16,660],[.18,.16,880],[.36,.16,660],[.54,.16,880]],1.6)};
+const au=new Audio();au.loop=true;let corte=0;
+const suena=(k,ms)=>{clearTimeout(corte);au.src=SON[k];au.play().catch(()=>{});try{navigator.vibrate?.([300,150,300])}catch(e){}if(ms)corte=setTimeout(calla,ms)};
+const calla=()=>{clearTimeout(corte);au.pause()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden){pausa();calla()}else if($('#cro')){inicioTramo=Date.now();tic()}});addEventListener('pagehide',pausa);
+const pinta=h=>{clearTimeout(timer);clearTimeout(timer4);timer4=0;calla();$('#prog').textContent=s.n?`App ${s.n} de 6`:'Bloqueado';V.innerHTML=h;V.scrollTop=0;tic()};
+
+function teclado(t,sub,obj,mal){
+ alvo=obj;pin='';validando=false;
+ pinta(`<div class="lock"><h1>${t}</h1><p style="margin-top:8px">${sub}</p><div class="dots ${mal?'mal':''}">${'<i></i>'.repeat(4)}</div><div class="keys">${[1,2,3,4,5,6,7,8,9].map(k=>`<button data-k="${k}">${k}</button>`).join('')}<span></span><button data-k="0">0</button><button data-k="b" aria-label="Borrar">←</button></div>${obj?'<button class="link" data-a="volver">Volver</button>':''}</div>`);
+}
+function tecla(k){
+ if(validando)return;
+ if(k==='b')pin=pin.slice(0,-1);else if(pin.length<4)pin+=k;
+ document.querySelectorAll('.dots i').forEach((e,i)=>e.classList.toggle('on',i<pin.length));
+ if(pin.length<4)return;
+ const bien=pin===(alvo?CODIGOS[alvo-1]:INICIO);validando=true;
+ timer=setTimeout(()=>{validando=false;if(bien){if(alvo===6)return fin();s.n=Math.max(s.n,alvo+1);save();casa()}else teclado('Casi','Ese no es el código. Mirá bien la tarjeta.',alvo,true)},200);
+}
+const bloqueo=()=>teclado('Tenés un regalo sin abrir','Este regalo no se abre como cualquier otro. Poné el código de tu tarjeta para empezar.',0);
+function casa(){
+ if(s.fin)return fin();
+ if(!s.n)return bloqueo();
+ pinta(`<h1 class="caja">${s.n===1?'Se desbloqueó algo':s.n===6?'Te están llamando':'Una app nueva'}</h1><div class="apps">${APPS.map((a,i)=>i<s.n?`<button class="app ${i===s.n-1?'nueva':''}" data-app="${i}" ${i<s.n-1?'disabled':''}>${svg(i)}${a.n}${i<s.n-1?'<small>✓ Completada</small>':''}</button>`:`<button class="app" disabled><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M20 28v-8a10 10 0 0120 0v8" fill="none" stroke="#c4123f" stroke-width="5"/><rect x="13" y="27" width="34" height="25" rx="7" fill="#c4123f"/></svg>Bloqueada</button>`).join('')}</div><div class="fin"><button class="link" data-a="reset">Empezar de nuevo</button></div>`);
+}
+const top_=i=>`<div class="top"><button data-a="casa">Volver</button><h2 style="margin-left:8px">${APPS[i].n}</h2></div>`;
+const rinde=i=>`<div class="fin"><button class="link" data-rindo="${i}">No me sale, ayudame</button></div>`;
+function lugar(i){if(s.t[i]==null){s.t[i]=TIEMPOS[i]*1000;save()}inicioTramo=document.hidden?0:Date.now();return `<div class="lugar"><div class="crono" id="cro" data-i="${i}" role="timer" aria-live="off"><b></b><span><i></i></span></div><h2>${APPS[i].lugar}</h2><p id="ayu"></p><button class="btn" data-hallo="${i}">${i===5?'¡Encontré la última tarjeta!':'Encontré la pista, avanzar'}</button><button class="link" data-ayuda="${i}">No lo encuentro</button></div>`}
+function tic(){const c=$('#cro');if(!c)return;const i=+c.dataset.i,q=Math.max(0,Math.ceil((s.t[i]-(inicioTramo?Date.now()-inicioTramo:0))/1000)),antes=c.dataset.q;
+ if(antes===String(q))return;c.dataset.q=q;c.firstChild.textContent=Math.floor(q/60)+':'+String(q%60).padStart(2,'0');
+ c.querySelector('i').style.width=q/TIEMPOS[i]*100+'%';c.classList.toggle('poco',q<=15);
+ if(!q){s.t[i]=0;inicioTramo=0;save();$('#ayu').textContent='Se acabó el tiempo, te lo digo: '+APPS[i].ayuda.toLowerCase();if(antes)suena('alarma',2800)}}
+setInterval(tic,250);
+function gana(i){if(!s.ok.includes(i))s.ok.push(i);save();abre(i)}
+
+function abre(i){
+ if(i!==s.n-1||s.fin)return;
+ const ok=s.ok.includes(i),t=top_(i);
+ if(i===0){pinta(t+(ok?`<div class="caja"><div class="hora">7:00</div><p style="text-align:center">Bueno, ya está. Arriba.</p></div>${lugar(0)}`:`<div class="caja"><div class="hora sona" id="h">7:00</div><p id="d" style="text-align:center">Es hora de levantarse a buscar tu regalo.</p></div><div class="fin"><button class="btn" data-a="snooze" id="sn">Cinco minutos más</button></div>`));snooze=0;if(!ok)suena('alarma')}
+ if(i===1){pinta(t+`<div class="visor"><svg id="foto" style="filter:blur(${ok?0:Math.abs(4-68)/2.6}px)" viewBox="0 0 340 300" preserveAspectRatio="xMidYMid slice"><path fill="#a9dde6" d="M0 0h340v300H0z"/><path stroke="#8fcbd6" stroke-width="3" d="M0 60h340M0 120h340M0 180h340M70 0v240M170 0v240M270 0v240"/><ellipse cx="170" cy="102" rx="82" ry="92" fill="#3d0718"/><ellipse cx="170" cy="102" rx="72" ry="82" fill="#eafcff"/><path d="M125 130l70-80M145 146l74-84" stroke="#fff" stroke-width="12"/><path d="M60 226h220c0 40-40 60-110 60S60 266 60 226z" fill="#fff"/><path d="M50 216h240v14H50z" fill="#fff6f3"/><path d="M160 216v-18h26" stroke="#c4123f" stroke-width="9" fill="none"/><path d="M246 216l4-28h20l4 28z" fill="#ffd23f"/><path d="M256 188l-8-28M264 188l6-30" stroke="#c4123f" stroke-width="5"/></svg></div>${ok?lugar(1):`<div class="caja" style="margin-top:16px"><label for="foco">Está fuera de foco. Movelo hasta que se vea.</label><input id="foco" type="range" min="0" max="100" value="4"></div>${rinde(1)}`}`)}
+ if(i===2){if(ok)pinta(t+`<div class="chat"><p>Ese mismo. Andá a verlo.</p></div>${lugar(2)}`);else{paso=0;charla=CHAT[0].m.map(m=>[m]);chat()}}
+ if(i===3){disp=ok?'0.7715708':'0';acc=op=null;nuevo=true;calc(ok)}
+ if(i===4){luz=new Set();pinta(t+(ok?lugar(4):`<p class="caja" style="margin-bottom:14px">Se cortó la luz. Pasá el dedo y encontrá las 4 palabras.</p><div class="oscuro" id="osc">${[['Donde',12,14],['nos',66,34],['quedamos',10,56],['dormidos',39,78]].map(([w,x,y])=>`<b style="left:${x}%;top:${y}%">${w}</b>`).join('')}</div><p id="cta" style="text-align:center;margin-top:10px">0 de 4</p>${rinde(4)}`))}
+ if(i===5){pinta(ok?t+`<div class="chat">${LLAMADA.map(m=>`<p>${m}</p>`).join('')}</div>${lugar(5)}`:`<div class="llama caja"><div class="vibra">${svg(5)}</div><h1>Desconocido</h1><p>Llamada entrante</p><button class="btn" data-a="atender">Atender</button></div>`);if(!ok)suena('tel')}
+}
+function chat(){pinta(top_(2)+`<div class="chat">${charla.map(([m,y])=>`<p class="${y?'yo':''}">${m}</p>`).join('')}</div><div class="ops">${CHAT[paso].o.map((o,j)=>`<button data-op="${j}">${o}</button>`).join('')}</div>`);V.scrollTop=9999}
+/* calculadora de siete segmentos */
+const SEG={0:'abcdef',1:'bc',2:'abged',3:'abgcd',4:'fgbc',5:'afgcd',6:'afgedc',7:'abc',8:'abcdefg',9:'abcdfg','-':'g'};
+const P={a:'M5 3h20',b:'M27 5v17',c:'M27 27v17',d:'M5 46h20',e:'M3 27v17',f:'M3 5v17',g:'M5 24.500h20'};
+function lcd(t){let x=0,h='';for(const c of t){if(c==='.'){h+=`<circle cx="${x-3}" cy="48" r="3" fill="#22030d"/>`;continue}
+ h+=`<g transform="translate(${x+3} 1)">${[...(SEG[c]||'')].map(k=>`<path d="${P[k]}"/>`).join('')}</g>`;x+=41}
+ const w=Math.max(x,330);return `<svg viewBox="${x-w-2} -2 ${w+4} 55" stroke="#22030d" stroke-width="5" stroke-linecap="round" fill="none" role="img" aria-label="${t}">${h}</svg>`}
+function calc(ok){
+ pinta(top_(3)+`<div class="lcd ${ok?'giro':''}" id="lcd">${lcd(disp)}</div>`+(ok?lugar(3):`<p class="caja" style="margin-top:14px;padding:14px 18px">Hacé <strong>0,5 + 0,2715708</strong> y mirá el resultado de cabeza.</p><p id="calcmsg" role="status"></p><div class="calc">${['7','8','9','C','4','5','6','×','1','2','3','−','0',',','=','+'].map(k=>`<button class="${/[0-9,]/.test(k)?'':'op'}" data-c="${k}">${k}</button>`).join('')}</div><div class="fin"><button class="btn" data-a="girar">Dar vuelta la pantalla</button><button class="link" data-rindo="3">No me sale, ayudame</button></div>`));
+}
+function cuenta(k){
+ if(/\d/.test(k)){if(nuevo){disp=k;nuevo=false}else if(disp.replace('.','').length<8)disp=disp==='0'?k:disp+k}
+ else if(k===','){if(nuevo){disp='0.';nuevo=false}else if(!disp.includes('.'))disp+='.'}
+ else if(k==='C'){disp='0';acc=op=null;nuevo=true}
+ else{const v=+disp;if(op&&!nuevo){const r=op==='+'?acc+v:op==='−'?acc-v:acc*v;disp=Math.abs(r)>99999999?'0':String(+r.toFixed(7)).slice(0,10);if(/e/.test(disp))disp='0'}
+  acc=+disp;op=k==='='?null:k;nuevo=true}
+ $('#lcd').innerHTML=lcd(disp);
+}
+function fin(){
+ s.fin=true;save();
+ pinta(`<div class="lock"><div style="font-size:48px" aria-hidden="true">🎁</div><h1>Un último secreto...</h1><p style="margin:14px 0 18px">${FINAL}</p><p style="font-size:1.15em;font-weight:bold;font-style:italic;margin:20px 0">Buscá debajo del lugar donde termina nuestro día y empiezan nuestros sueños.</p><p style="margin:24px 0 12px">Feliz Navidad, mi amor. ❤️</p><button class="link" data-a="reset">Jugar de nuevo</button></div>${Array.from({length:26},(_,i)=>`<i class="pap" style="left:${i*3.9}%;background:${['#ffd23f','#c4123f','#fff6f3','#2f8fa6'][i%4]};animation-delay:-${(i*.77)%3.5}s"></i>`).join('')}`);
+ $('#prog').textContent='Completo';
+}
+V.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.k)tecla(d.k);
+ else if(d.app){if(+d.app===s.n-1)abre(+d.app);}
+ else if(d.c)cuenta(d.c);
+ else if(d.rindo)gana(+d.rindo);
+ else if(d.ayuda){$('#ayu').textContent=APPS[d.ayuda].ayuda}
+ else if(d.hallo){const i=+d.hallo;if(i!==s.n-1||!s.ok.includes(i))return;pausa();teclado(i===5?'Último código':'¡Encontraste una pista!','Ingresá los cuatro números de la tarjeta que encontraste.',i+1)}
+ else if(d.op){charla.push([CHAT[paso].o[d.op],1]);paso++;if(paso<CHAT.length){charla.push(...CHAT[paso].m.map(m=>[m]));chat()}else gana(2)}
+ else if(d.a==='casa'){pausa();casa()}
+ else if(d.a==='volver')abre(alvo-1);
+ else if(d.a==='snooze'){snooze++;calla();if(snooze>2)gana(0);else{const h=$('#h');h.classList.remove('sona');h.textContent='7:'+String(snooze*5).padStart(2,'0');$('#d').textContent='Zzz...';b.disabled=true;
+  timer=setTimeout(()=>{h.classList.add('sona');b.disabled=false;$('#d').textContent=snooze===1?'¿En serio? Dale, que hay un regalo.':'Última vez. No voy a parar hasta que te levantes.';if(snooze===2)b.textContent='Bueno, me levanto';suena('alarma')},1500)}}
+ else if(d.a==='girar'){$('#lcd').classList.add('giro');const bien=disp==='0.7715708';timer=setTimeout(()=>bien?gana(3):($('#lcd').classList.remove('giro'),$('#calcmsg').textContent='Todavía no. Revisá la suma y probá otra vez.'),bien?2200:1500)}
+ else if(d.a==='atender'){let j=0;pinta(`<div class="top"><h2>Desconocido, en línea</h2></div><div class="chat" id="ll"></div>`);const sig=()=>{if(j<LLAMADA.length){const p=document.createElement('p');p.textContent=LLAMADA[j++];$('#ll').append(p);timer=setTimeout(sig,2600)}else gana(5)};sig()}
+ else if(d.a==='reset'){if(b.dataset.s){inicioTramo=0;s={n:0,ok:[],t:{},fin:false};save();bloqueo()}else{b.dataset.s=1;b.textContent='¿Borrar todo? Tocá otra vez'}}
+});
+V.addEventListener('input',e=>{if(e.target.id==='foco')$('#foto').style.filter=`blur(${Math.abs(e.target.value-68)/2.6}px)`});
+V.addEventListener('change',e=>{if(e.target.id==='foco'&&Math.abs(e.target.value-68)<6)gana(1)});
+const alumbra=e=>{const o=e.target.closest('#osc');if(!o)return;const r=o.getBoundingClientRect(),x=e.clientX,y=e.clientY;o.style.setProperty('--x',x-r.left+'px');o.style.setProperty('--y',y-r.top+'px');
+ o.querySelectorAll('b').forEach((b,i)=>{const q=b.getBoundingClientRect();if(Math.hypot(q.x+q.width/2-x,q.y+q.height/2-y)<48)luz.add(i)});
+ $('#cta').textContent=luz.size+' de 4';if(luz.size===4&&!timer4){timer4=setTimeout(()=>{timer4=0;if($('#osc'))gana(4)},1200)}};
+let timer4=0;
+V.addEventListener('pointermove',alumbra);V.addEventListener('pointerdown',alumbra);
+addEventListener('keydown',e=>{if($('.keys')){if(/^\d$/.test(e.key))tecla(e.key);else if(e.key==='Backspace')tecla('b')}});
+casa();
+}
+</script></body></html>
